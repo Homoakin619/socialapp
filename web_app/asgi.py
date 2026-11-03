@@ -22,6 +22,8 @@ from chat.consumers import ChatConsumer
 from core.consumers import RefreshConsumer
 
 
+import utils.transport
+import utils.session
 application = ProtocolTypeRouter({
     'http': http_application,
     'websocket': AuthMiddlewareStack(
